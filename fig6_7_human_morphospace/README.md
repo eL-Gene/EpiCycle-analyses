@@ -8,7 +8,8 @@ Words used in the code vs the manuscript: see `TERMINOLOGY.md` at the repository
 (`leiden` = shape cluster, `niche_leiden_r1.5` of `hop3_pure` = niche cluster, `area` = cell volume).
 
 The input is the per-cell feature table of the human stacks segmented in the EpiCycle plugin's
-stack-segmentation step (Step 4), with the zebrafish-to-human pair of `../fig5_mammalian_epithelia/`,
+stack-segmentation step (Step 4) with the final human pair, the fifth round of HITL training started
+from the zebrafish-to-human pair of `../fig5_mammalian_epithelia/`,
 plus that Step 4 workspace for the contact graphs, the label volumes and the cell meshes. Notebook 01 builds the
 shape morphospace, 02 the niche embedding over the cell contact graph; 03, 04 and 05 read their
 pickles back and draw the panels; `stats/` holds the four-group statistics of Fig. 7 I-L (see

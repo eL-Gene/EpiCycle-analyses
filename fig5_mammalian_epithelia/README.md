@@ -15,8 +15,10 @@ Words used in the code vs the manuscript: see `TERMINOLOGY.md` at the repository
 | `salivary_gland/cleanup_consensus.ipynb` | 5A, 5B | Makes the cell and nucleus masks consistent: every nucleus inside exactly one cell |
 | `human/finetuning_zf_to_human/finetune_zf_to_human_lateral.ipynb`, `finetune_zf_to_human_axial.ipynb` | 5C-F, Video S6 | Fine-tune the zebrafish DSM pair on one corrected human crop |
 
-The human stacks of Fig. 5C-F were then segmented with the fine-tuned pair in the EpiCycle
-plugin (Step 4). That workspace is deposited as `data/fig6_7/workspace/` and is described in
+That fine-tuned pair is the intermediate pair of the manuscript. It was the starting point of five
+human-in-the-loop rounds in the plugin (Step 2) over 29 crops from the 13 human stacks; the curated
+slices and the round checkpoints are in `data/ground_truth/human/hitl_workspace/` and `hitl_rounds/`.
+The final round's pair then segmented the human stacks of Fig. 5C-F in the plugin's Step 4. That workspace is deposited as `data/fig6_7/workspace/` and is described in
 `../fig6_7_human_morphospace/README.md`.
 
 The two run notebooks are the EpiCycle whole-tissue engine notebook (`packages.epicycle_scaledseg`
