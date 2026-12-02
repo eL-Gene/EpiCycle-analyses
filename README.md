@@ -1,6 +1,6 @@
 # EpiCycle-analyses
 
-Code behind the figures of *Quitevis et al., EpiCycle* (in preparation). This repository holds
+Code behind the figures of Quitevis et al., *EpiCycle: A flexible approach for scalable, three-dimensional reconstructions of complex epithelial tissues*, bioRxiv 2026, [doi:10.64898/2026.11.20.767655](https://doi.org/10.64898/2026.11.20.767655). This repository holds
 the analysis scripts, the notebooks, with the printed output of the original runs, and the small
 summary tables. The segmentation method itself is the EpiCycle napari plugin
 (https://github.com/eL-Gene/EpiCycle); nothing from it is copied here, and `environment.yml` installs the
@@ -56,7 +56,13 @@ for permissive, and so on); `TERMINOLOGY.md` is the translation table.
 | Fig. 5C to F; Video S6 | zebrafish-to-human fine-tuning, then segmentation of the human stacks in the EpiCycle plugin (its Step 4) | `fig5_mammalian_epithelia/human/finetuning_zf_to_human/`; the plugin workspace is `data/fig6_7/workspace/` in the deposit | yes |
 | Fig. 6, 7; Videos S6, S7 | human cell morphospace and niche analysis | `fig6_7_human_morphospace/notebooks/01`, `02`, `03`, `04`, `05`; `stats/`; input is `data/fig6_7/all_stacks_features.csv` (included in this repository) plus the plugin workspace in the deposit | no |
 | Fig. 7 I to L statistics | group descriptives, omnibus and post hoc tests | `fig6_7_human_morphospace/stats/` | no |
-| Tables S1, S3, S5, S6 | the settings and feature lists as run | the "Settings as run" sections of the figure READMEs | no |
+| Tables S5, S6 | the training and segmentation settings as run | the "Settings as run" sections of the figure READMEs | no |
+| Tables S1, S3 | imaging settings; the feature dictionary | no code; Table S3's feature set is the one notebook 01 reads, listed in `fig6_7_human_morphospace/README.md` | no |
+
+Some steps of the paper were done interactively in the plugin and have no notebook here: the Fiji
+preprocessing, the ground-truth curation, the salivary gland and human HITL rounds, the human QC
+triage, and the Step 4 contact-graph extraction. The deposit holds their outputs (the curated stacks
+and slices, the round checkpoints, the Step 4 workspace).
 
 The run notebooks under `fig4_zebrafish_tissue_scale/` and `fig5_mammalian_epithelia/` document
 the settings used for each volume. They are not meant to be re-executed to reproduce a number
